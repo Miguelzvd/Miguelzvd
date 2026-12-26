@@ -122,26 +122,50 @@
 🕑︎ Time Zone: America/Fortaleza
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Markdown                 55 mins             █████████████░░░░░░░░░░░░   51.24 % 
+TypeScript               24 mins             ██████░░░░░░░░░░░░░░░░░░░   23.00 % 
+Python                   12 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.91 % 
+Other                    7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.86 % 
+Bash                     7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.84 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Claude Code              1 hr 45 mins        ████████████████████████░   97.48 % 
+VS Code                  2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.52 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+healthtranscript         1 hr 43 mins        ████████████████████████░   95.58 % 
+dilso                    3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.64 % 
+Obsidian Vault           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
+scratchpad               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Windows                  1 hr 48 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 1 hr 45 mins (97.94%)
+
+✍️ 1,403 lines written by AI, 1 lines written by hand (99.93% AI-written)
+
+🔤 1,015,875 Input Tokens, 248,084 Output Tokens
+
+💵 $20.59 Estimated AI Cost This Week
+
+🧠 2 AI Sessions, 31 AI Prompts
+
+Opus                     1,422 lines         █████████████████████████   100.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 99.93% of written lines came from AI
+📚 Verbose Prompter — average 2,351 characters per prompt
+🔁 Iterative Prompter — average 16 prompts per session
+🚀 High AI Trust — 0.07% of changed lines were hand-edited
 ```
 
 
- Last Updated on 25/12/2026 01:04:27 UTC
+ Last Updated on 26/12/2026 00:55:24 UTC
 <!--END_SECTION:waka-->
 
 <br/> 
