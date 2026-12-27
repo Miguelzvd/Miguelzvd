@@ -114,7 +114,9 @@
 <!--![Miguel's GitHub stats](https://github-readme-stats.vercel.app/api?username=Miguelzvd&show_icons=true&theme=radical)-->
  
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-286%20hrs%2014%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-287%20hrs%2054%20mins-blue?style=flat)
+
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%20hr%2045%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -165,7 +167,7 @@ Opus                     1,422 lines         ███████████�
 ```
 
 
- Last Updated on 26/12/2026 00:55:24 UTC
+ Last Updated on 27/12/2026 00:22:14 UTC
 <!--END_SECTION:waka-->
 
 <br/> 
