@@ -114,7 +114,7 @@
 <!--![Miguel's GitHub stats](https://github-readme-stats.vercel.app/api?username=Miguelzvd&show_icons=true&theme=radical)-->
  
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-287%20hrs%2054%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-287%20hrs%2055%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%20hr%2045%20mins-blue?style=flat)
 
@@ -124,30 +124,31 @@
 🕑︎ Time Zone: America/Fortaleza
 
 💬 Programming Languages: 
-Markdown                 55 mins             █████████████░░░░░░░░░░░░   51.24 % 
-TypeScript               24 mins             ██████░░░░░░░░░░░░░░░░░░░   23.00 % 
-Python                   12 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.91 % 
-Other                    7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.86 % 
-Bash                     7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.84 % 
+Markdown                 55 mins             █████████████░░░░░░░░░░░░   51.08 % 
+TypeScript               24 mins             ██████░░░░░░░░░░░░░░░░░░░   22.93 % 
+Python                   12 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.87 % 
+Bash                     7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.13 % 
+Other                    7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.84 % 
 
 🔥 Editors: 
-Claude Code              1 hr 45 mins        ████████████████████████░   97.48 % 
-VS Code                  2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.52 % 
+Claude Code              1 hr 45 mins        ████████████████████████░   97.18 % 
+VS Code                  3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.82 % 
 
 🐱‍💻 Projects: 
-healthtranscript         1 hr 43 mins        ████████████████████████░   95.58 % 
-dilso                    3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.64 % 
-Obsidian Vault           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
+healthtranscript         1 hr 43 mins        ████████████████████████░   95.59 % 
+dilso                    3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.63 % 
+Obsidian Vault           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 % 
 scratchpad               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 % 
 
 💻 Operating System: 
-Windows                  1 hr 48 mins        █████████████████████████   100.00 % 
+Windows                  1 hr 48 mins        █████████████████████████   99.69 % 
+Mac                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 45 mins (97.94%)
+⏱ AI Coding Time: 1 hr 45 mins (97.63%)
 
 ✍️ 1,403 lines written by AI, 1 lines written by hand (99.93% AI-written)
 
@@ -163,11 +164,11 @@ Opus                     1,422 lines         ███████████�
 🤖 AI-Driven — 99.93% of written lines came from AI
 📚 Verbose Prompter — average 2,351 characters per prompt
 🔁 Iterative Prompter — average 16 prompts per session
-🚀 High AI Trust — 0.07% of changed lines were hand-edited
+🚀 High AI Trust — 0.14% of changed lines were hand-edited
 ```
 
 
- Last Updated on 29/12/2026 03:28:46 UTC
+ Last Updated on 30/12/2026 01:46:02 UTC
 <!--END_SECTION:waka-->
 
 <br/> 
