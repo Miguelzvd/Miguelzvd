@@ -124,51 +124,26 @@
 🕑︎ Time Zone: America/Fortaleza
 
 💬 Programming Languages: 
-Markdown                 55 mins             █████████████░░░░░░░░░░░░   51.08 % 
-TypeScript               24 mins             ██████░░░░░░░░░░░░░░░░░░░   22.93 % 
-Python                   12 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.87 % 
-Bash                     7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.13 % 
-Other                    7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.84 % 
+Bash                     0 secs              █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Claude Code              1 hr 45 mins        ████████████████████████░   97.18 % 
-VS Code                  3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.82 % 
+VS Code                  0 secs              █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-healthtranscript         1 hr 43 mins        ████████████████████████░   95.59 % 
-dilso                    3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.63 % 
-Obsidian Vault           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 % 
-scratchpad               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 % 
+healthtranscript         0 secs              █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  1 hr 48 mins        █████████████████████████   99.69 % 
-Mac                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
+Mac                      0 secs              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 45 mins (97.63%)
-
-✍️ 1,403 lines written by AI, 1 lines written by hand (99.93% AI-written)
-
-🔤 1,015,875 Input Tokens, 248,084 Output Tokens
-
-💵 $20.59 Estimated AI Cost This Week
-
-🧠 2 AI Sessions, 31 AI Prompts
-
-Opus                     1,422 lines         █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 99.93% of written lines came from AI
-📚 Verbose Prompter — average 2,351 characters per prompt
-🔁 Iterative Prompter — average 16 prompts per session
-🚀 High AI Trust — 0.14% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 01/01/2027 01:47:34 UTC
+ Last Updated on 02/01/2027 01:49:09 UTC
 <!--END_SECTION:waka-->
 
 <br/> 
